@@ -1,6 +1,6 @@
 # gere um programa que registre o nome de uma turma de 3 alunos.
 
-aluno1 = input("Digite o nome do aluno 1: "
+aluno1 = input("Digite o nome do aluno 1: ") # Linha corrigida!
 aluno2 = input("Digite o nome do aluno 2: ")
 aluno3 = input("Digite o nome do aluno 3: ")
 
